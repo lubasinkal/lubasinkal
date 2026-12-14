@@ -1,7 +1,5 @@
 <div align="center">
 
-<img width="100%" alt="Generated banner: Monte Carlo paths and a survival curve, with a terminal prompt" src="assets/banner.png" />
-
 # Lubasinkal
 
 **Builds fast software where math, logic, and finance meet.**
