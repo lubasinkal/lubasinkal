@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Palais de la Cité, Très Riches Heures (Limbourg Brothers, c. 1400), public domain" src="assets/banner.png" />
+<img width="100%" alt="Generated banner: Monte Carlo paths and a survival curve, with a terminal prompt" src="assets/banner.png" />
 
 # Lubasinkal
 
