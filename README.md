@@ -1,5 +1,7 @@
 <div align="center">
 
+<img width="100%" alt="Palais de la Cité, Très Riches Heures (Limbourg Brothers, c. 1400), public domain" src="assets/banner.png" />
+
 # Lubasinkal
 
 **Builds fast software where math, logic, and finance meet.**
