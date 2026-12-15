@@ -1,6 +1,6 @@
 <div align="center">
 
-# Lubasinkal
+# lubasinkal
 
 **Builds fast software where math, logic, and finance meet.**
 
