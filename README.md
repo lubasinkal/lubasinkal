@@ -2,23 +2,22 @@
 
 <br>
 
-![Go](https://img.shields.io/badge/Go-0a0a0a?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-0a0a0a?style=flat-square&logo=nuxt&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-0a0a0a?style=flat-square&logo=neovim&logoColor=white)
-
-<br>
 ![test](./assets/tall-hole.webp)
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=lubasinkal&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=fafafa&icon_color=fafafa&text_color=a1a1aa" />
 
 <br>
 
-![Ainz Ooal Gown](./assets/overlord-iv-ainz-ooal-gown.gif)
+<img width="800" src="./assets/overlord-iv-ainz-ooal-gown.gif" alt="Ainz Ooal Gown" />
 
 <br><br>
 
 [![lubasiverse.com](https://img.shields.io/badge/lubasiverse.com-0a0a0a?style=flat-square&logo=googlechrome&logoColor=white)](https://lubasiverse.com)
 [![X](https://img.shields.io/badge/X-0a0a0a?style=flat-square&logo=x&logoColor=white)](https://x.com/lubasinkal)
+
+![Go](https://img.shields.io/badge/Go-0a0a0a?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-0a0a0a?style=flat-square&logo=nuxt&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-0a0a0a?style=flat-square&logo=neovim&logoColor=white)
 
 </div>
 
