@@ -1,9 +1,5 @@
 <div align="center">
 
-# lubasinkal
-
-**Builds fast software where math, logic, and finance meet.**
-
 <br>
 
 ![Go](https://img.shields.io/badge/Go-0a0a0a?style=flat-square&logo=go&logoColor=white)
@@ -14,7 +10,10 @@
 <br>
 <![test](./assets/tall-hole.webp) 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=lubasinkal&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=fafafa&icon_color=fafafa&text_color=a1a1aa" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=lubasinkal&hide_border=true&background=0a0a0a&stroke=27272a&ring=fafafa&fire=fafafa&currStreakLabel=fafafa&sideLabels=a1a1aa&dates=52525b&currStreakNum=fafafa&sideNums=fafafa" />
+
+<br>
+
+![Ainz Ooal Gown](./assets/overlord-iv-ainz-ooal-gown.gif)
 
 <br><br>
 
