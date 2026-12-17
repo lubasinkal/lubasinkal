@@ -4,12 +4,7 @@
 
 <br><br>
 
-[![lubasiverse.com](https://img.shields.io/badge/lubasiverse.com-0a0a0a?style=flat-square&logo=googlechrome&logoColor=white)](https://lubasiverse.com)
-[![X](https://img.shields.io/badge/X-0a0a0a?style=flat-square&logo=x&logoColor=white)](https://x.com/lubasinkal)
-
 ![Go](https://img.shields.io/badge/Go-0a0a0a?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-0a0a0a?style=flat-square&logo=nuxt&logoColor=white)
 ![Neovim](https://img.shields.io/badge/Neovim-0a0a0a?style=flat-square&logo=neovim&logoColor=white)
 
 </div>
