@@ -8,7 +8,7 @@
 ![Neovim](https://img.shields.io/badge/Neovim-0a0a0a?style=flat-square&logo=neovim&logoColor=white)
 
 <br>
-<![test](./assets/tall-hole.webp) 
+![test](./assets/tall-hole.webp)
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=lubasinkal&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=fafafa&icon_color=fafafa&text_color=a1a1aa" />
 
 <br>
